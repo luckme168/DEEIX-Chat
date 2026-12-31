@@ -105,6 +105,7 @@ ENV FRONTEND_DIST_DIR=/app/frontend/out
 
 EXPOSE 8080
 
-VOLUME ["/app/storage", "/app/data"]
+
+RUN mkdir -p /app/data /app/storage
 
 CMD ["/app/deeix-chat"]
